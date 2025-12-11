@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project_group2/",
+    "build": "vite build --base=/html-css-125-Anna-Puchkova/",
     "preview": "vite preview"
   },
   "devDependencies": {
